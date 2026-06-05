@@ -1,6 +1,5 @@
 # Portfolio Personal - Pablo Oliveros
 Portfolio profesional desarrollado con **Bootstrap 5** como parte del proyecto del ciclo formativo de Desarrollo de Aplicaciones Web.
-## Ver en vivo
 
 ## 📁 Estructura del proyecto
 ```
